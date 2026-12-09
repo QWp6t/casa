@@ -57,8 +57,11 @@ in
       # units without noisy D-Bus activation failures.
       linger = true;
       shell = pkgs.zsh;
+      extraGroups = [ "rancher-docker" ];
     };
   users.users.root.linger = true;
+
+  users.groups.rancher-docker.gid = 101;
 
   programs.nix-ld.enable = true;
   programs.zsh.enable = true;
