@@ -27,16 +27,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796855966,
-        "narHash": "sha256-HJkKmfUVkER33FF7vUIoG6h/PCd9b83UYeWTke8kONY=",
+        "lastModified": 1797489401,
+        "narHash": "sha256-cFTwbSa8YnLyCbXvZeKIZdIZNnNClm4YawFp+8pZ7As=",
         "owner": "basecamp",
         "repo": "basecamp-cli",
-        "rev": "f5ee200cefd360353c5047550dbd966aaff87716",
+        "rev": "d9d5fb4fa06228d9e81669c664381499279c17a8",
         "type": "github"
       },
       "original": {
         "owner": "basecamp",
-        "ref": "v0.32.0",
+        "ref": "v0.33.0",
         "repo": "basecamp-cli",
         "type": "github"
       }
